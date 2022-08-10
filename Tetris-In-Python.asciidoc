@@ -1,5 +1,7 @@
 import pygame
-import random
+import 
+***
+random
 
 colors = [
     (0, 0, 0),
@@ -216,3 +218,4 @@ while not done:
     clock.tick(fps)
 
 pygame.quit()
+***
